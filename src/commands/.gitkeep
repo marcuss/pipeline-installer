@@ -1,0 +1,9 @@
+# CLI commands
+
+- init.ts (war-room #52)
+- preflight.ts (war-room #50)
+- install.ts (orchestrates everything)
+- smoke.ts (war-room #57)
+- setup-runner.ts (interactive runner registration)
+
+CLI scaffolding spec: war-room #51

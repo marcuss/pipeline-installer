@@ -1,0 +1,8 @@
+# Customer-facing docs
+
+To be written:
+- architecture.md (deep dive on 4 workflows + 2 agents)
+- troubleshooting.md (extracted from SETUP.md template)
+- customizing-agents.md (overriding prompts per customer)
+
+Spec: war-room #58

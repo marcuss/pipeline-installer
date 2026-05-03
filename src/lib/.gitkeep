@@ -1,0 +1,11 @@
+# Library modules (each tracked by a war-room sub-issue)
+
+- preflight.ts → war-room #50
+- config.ts → war-room #52
+- labels.ts → war-room #53
+- workflows.ts → war-room #54
+- agents.ts → war-room #55
+- setup-doc.ts → war-room #56
+- project.ts → war-room #59 (v2)
+- smoke.ts → war-room #57
+- gh.ts → shared gh CLI wrapper

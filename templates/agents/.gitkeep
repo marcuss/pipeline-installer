@@ -1,0 +1,9 @@
+# Agent prompt templates (war-room #55)
+
+Files to create:
+- developer.md.tmpl
+- reviewer.md.tmpl
+
+Source patterns:
+- https://github.com/marcuss/war-room/blob/main/apps/os/agents/war-room-developer.md
+- https://github.com/marcuss/war-room/blob/main/apps/os/agents/war-room-reviewer.md

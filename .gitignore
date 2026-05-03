@@ -1,0 +1,40 @@
+# dependencies
+node_modules/
+.npm/
+
+# build output
+dist/
+*.tsbuildinfo
+
+# test
+coverage/
+.nyc_output/
+
+# editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# env / secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# logs
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# os
+Thumbs.db
+
+# claude / agents
+.claude/
+.claude-conversations/
+
+# customer testing artifacts
+.customer-test-*/

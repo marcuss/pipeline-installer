@@ -1,0 +1,9 @@
+# Workflow templates go here (war-room #54)
+
+Files to create:
+- pickup.yml.tmpl
+- review.yml.tmpl
+- merge.yml.tmpl
+- sync-project.yml.tmpl
+
+All MUST bake in the 6 lessons from war-room learnings (2026-05-02). See war-room #54 for spec.
